@@ -1,0 +1,10 @@
+:root {
+  display: flex;
+  width: 1825px;
+  height: 1063px;
+  padding: 58px 59px;
+  align-items: flex-start;
+  gap: 75px;
+
+  background: #fff;
+}
